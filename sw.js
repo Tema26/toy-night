@@ -1,7 +1,7 @@
-const VERSION = '4a0641a5b743';
+const VERSION = '8782f7fd9dfc';
 const FILES = [
- "./assets/index-BHziS04m.js",
- "./assets/index-D2XdtneS.css",
+ "./assets/index-DwYPZJBQ.css",
+ "./assets/index-i5X_02Y7.js",
  "./assets/nunito-cyrillic-700-normal-DP36NgGt.woff2",
  "./assets/nunito-cyrillic-900-normal-CWPcV0_V.woff2",
  "./assets/nunito-latin-700-normal-Dort48En.woff2",
