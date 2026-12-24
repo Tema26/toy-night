@@ -1,0 +1,6 @@
+{
+  "name": "Ночь игрушек", "short_name": "Ночь игрушек", "lang": "ru",
+  "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#1b1446", "theme_color": "#1b1446",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
